@@ -1,0 +1,7 @@
+{
+  "name": "catalogo-recetas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
