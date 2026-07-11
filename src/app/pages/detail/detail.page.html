@@ -1,0 +1,71 @@
+<ion-header>
+
+  <ion-toolbar color="primary">
+
+    <ion-buttons slot="start">
+
+      <ion-back-button defaultHref="/home"></ion-back-button>
+
+    </ion-buttons>
+
+    <ion-title>
+
+      Detalle de la receta
+
+    </ion-title>
+
+  </ion-toolbar>
+
+</ion-header>
+
+<ion-content
+class="ion-padding"
+*ngIf="recipe">
+
+  <ion-card>
+
+    <ion-card-header>
+
+      <ion-card-title>
+
+        {{recipe.name}}
+
+      </ion-card-title>
+
+    </ion-card-header>
+
+    <ion-card-content>
+
+      <p>
+
+        Tiempo de preparación:
+
+        {{recipe.minutes}}
+
+        minutos
+
+      </p>
+
+      <p>
+
+        Estado:
+
+        {{recipe.favorite ? 'Favorita' : 'No favorita'}}
+
+      </p>
+
+      <ion-button
+
+        expand="block"
+
+        (click)="recipeService.toggleFavorite(recipe.id)">
+
+        {{recipe.favorite ? 'Quitar de favoritas' : 'Marcar como favorita'}}
+
+      </ion-button>
+
+    </ion-card-content>
+
+  </ion-card>
+
+</ion-content>

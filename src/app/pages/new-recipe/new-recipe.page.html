@@ -1,0 +1,65 @@
+<ion-header>
+
+  <ion-toolbar color="primary">
+
+    <ion-title>
+
+      Nueva receta
+
+    </ion-title>
+
+  </ion-toolbar>
+
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-item>
+
+    <ion-label position="stacked">
+
+      Nombre
+
+    </ion-label>
+
+    <ion-input
+
+      [(ngModel)]="name"
+
+      placeholder="Nombre de la receta">
+
+    </ion-input>
+
+  </ion-item>
+
+  <ion-item>
+
+    <ion-label position="stacked">
+
+      Tiempo de preparación
+
+    </ion-label>
+
+    <ion-input
+
+      type="number"
+
+      [(ngModel)]="minutes"
+
+      placeholder="Minutos">
+
+    </ion-input>
+
+  </ion-item>
+
+  <ion-button
+
+      expand="block"
+
+      (click)="saveRecipe()">
+
+      Guardar receta
+
+  </ion-button>
+
+</ion-content>
